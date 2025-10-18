@@ -131,7 +131,7 @@
             guardianTitle.innerHTML = `<i class="fa-solid fa-robot"></i> إحصائيات الحارس: ${guardianId}`;
             
             try {
-                const response = await fetch(`https://guardians-of-nile.vercel.app/`);
+               const response = await fetch(`https://guardians-of-nile.vercel.app/api/v1/readings/${guardianId}`);
                 const readings = await response.json();
 
                 if (readings.length > 0) {
@@ -158,4 +158,5 @@
         fetchDataForGuardian();
     </script>
 </body>
+
 </html>
